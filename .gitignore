@@ -1,0 +1,121 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.env
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+
+# Env files
+.env.*
+!*.env.example
+docker/.env
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+
+# Tests / coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+.pytest_cache/
+
+# Type/linters
+.mypy_cache/
+.dmypy.json
+ruff_cache/
+.pytype/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints
+
+# Docker
+docker-compose.override.yml
+**/.dockerignore
+
+# Logs / runtime
+*.log
+logs/
+tmp/
+temp/
+
+# Databases (локальные)
+*.sqlite3
+*.db
+
+# Local volumes/data
+data/
+volumes/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node/Vue (frontend и любые UI-папки)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Vue build outputs
+dist/
+.cache/
+.temp/
+*.local
+
+# Vue CLI / Vite специфичное
+vite.config.local.*
+vite.config.*.local.*
+.vite/
+.sass-cache/
+.eslintcache
+
+# Frontend tooling artifacts
+*.tsbuildinfo
+
+# Gateway (если там есть Node/Vue tooling)
+gateway/node_modules/
+gateway/dist/
+gateway/.vite/
+gateway/.eslintcache
+gateway/package-lock.json
+gateway/yarn.lock
+gateway/pnpm-lock.yaml
+
+# Backend-specific Alembic cache only (миграции — в репозитории)
+modelbridge-backend/app/data/migrations/versions/__pycache__/
+
+# Docker build cache dirs (если где-то используешь)
+**/.cache/
+
+# Docs build artifacts (если используешь генерацию)
+docs/.cache/
+docs/dist/
+
+# Obsidian vault settings
+obsidian/
+obsidian/.obsidian
